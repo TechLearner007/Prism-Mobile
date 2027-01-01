@@ -1,0 +1,31 @@
+Prism Mobile 1.0.0-beta.2 — Build and test report
+2027-01-01 (IST)
+
+PASS: Vite production UI, Java compilation, D8, Android resource packaging.
+PASS: Signed APK v2/v3 verification and 16 KB native library alignment.
+PASS: Package dev.prism.mobile, versionCode 10002, versionName 1.0.0-beta.2.
+PASS: Android API 26–35 build configuration, arm64-v8a.
+PASS: Original Beta 1 signing certificate SHA-256 matches:
+fac1f1cb8c7ef4aa1680120d273171b4c7b83adc52d0cb397b0d2f11246657aa
+PASS: Native engine binary byte-for-byte matches Beta 1 (SHA-256):
+991d8399f19c247aae069512b08bca00ec4df41d42c6968cc914b15825f036a2
+PASS: APK archive integrity.
+PASS: 23 host Java checks for browser host rules, URL handling and release version ordering.
+PASS: 7 phone-sized Chromium UI scenario groups using a mocked Android bridge:
+first-run welcome, swipe gestures, appearance, optional browser navigation,
+blocker settings, mocked link capture, own-repository update review, original
+download review and pause, clipboard/share handoff and persistence.
+
+Beta 1 previously passed a host Rust-engine HTTP range download/pause/resume/hash
+integration test. Beta 2 reuses the identical engine binary; no new engine
+behavior was introduced or independently re-tested here.
+
+NOT TESTED: Real Android device/emulator launch or upgrade, Android WebView
+rendering and download interception, live ad blocking across real websites,
+physical swipe behavior, Android foreground service/storage/intent behavior,
+live GitHub release lookup/download/installation. No connected Android device
+was available. The test suite mocks the Android bridge, not these OS features.
+
+Browser ad blocking: 227 bundled host rules, custom hosts, site exceptions,
+conservative cosmetic filtering. No guarantee of all ads or authenticated downloads.
+Signing key/password remain private and are excluded from distributable source.
