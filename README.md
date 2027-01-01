@@ -1,8 +1,30 @@
 # Prism Mobile 1.0.0-beta.2 (unofficial Android port)
 
+<p align="center">
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.2/Prism-Mobile-1.0.0-beta.2-arm64.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20APK-1.0.0%20BETA%202-8175EC?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download Prism Mobile APK"></a>
+</p>
+
+<p align="center"><strong><a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.2/Prism-Mobile-1.0.0-beta.2-arm64.apk">Direct APK download</a></strong> · Android 8.0+ · ARM64 · 10.1 MB<br>
+<a href="https://github.com/TechLearner007/Prism-Mobile/releases">All releases</a> · <a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.2">Release notes and checksums</a></p>
+
 Prism Mobile is an Android adaptation of [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager), based on upstream revision 106dc8f027d18613f52f035e5fb86046e57429c0 (Prism 1.4.6).
 
 Original copyright (c) 2026 Jan Sechovec and Prism contributors. Application Rebuild and ported by GPT / Tharan. The original MIT license, bundled font notices and dependency licenses are retained. This is an independent port, not an official upstream release.
+
+## Screenshots
+
+Actual Prism Mobile Beta 2 screens, captured on Android. Tap a screenshot to view it at full size.
+
+<table>
+  <tr>
+    <td align="center"><strong>Downloads dashboard</strong><br><a href="screenshot-downloads.webp"><img src="screenshot-downloads.webp" width="270" alt="Prism Mobile downloads dashboard"></a></td>
+    <td align="center"><strong>Live download details</strong><br><a href="screenshot-transfer.webp"><img src="screenshot-transfer.webp" width="270" alt="Prism Mobile download progress, file map, speed graph and connections"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Optional browser</strong><br><a href="screenshot-browser.webp"><img src="screenshot-browser.webp" width="270" alt="Prism browser with ad and tracker protection"></a></td>
+    <td align="center"><strong>Browser integration</strong><br><a href="screenshot-integration.webp"><img src="screenshot-integration.webp" width="270" alt="Prism Mobile Android Share and browser integration options"></a></td>
+  </tr>
+</table>
 
 ## Beta 2
 
