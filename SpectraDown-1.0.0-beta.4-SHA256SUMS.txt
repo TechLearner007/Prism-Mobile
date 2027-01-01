@@ -1,0 +1,4 @@
+cdfa1e96dfdce8e7995ebc34db852c5952056a823799b591ed7df2b13702739c  SpectraDown-1.0.0-beta.4-arm64.apk
+dc38656dfdf0ec31ad1166dff7e07c3f9f6f8e939052508c75d3b13a1834f227  SpectraDown-1.0.0-beta.4-source.zip
+9321d3df0077a48e899e6604512276f5ee2afc3c7cf300800263d6a336008ab5  SpectraDown-1.0.0-beta.4-LICENSES.zip
+f0e337084b87ba5f0692aa5446d9a46fbc62b06e603ae6555e08de3a136056b2  SpectraDown-1.0.0-beta.4-TEST-REPORT.txt
