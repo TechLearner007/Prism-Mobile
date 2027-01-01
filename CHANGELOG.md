@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0-beta.3
+
+- SpectraDown rebrand and selected logo A across launcher and app.
+- Persistent folder picker, public Downloads/SpectraDown, visible save errors and retries.
+- Long-press download card deletion with keep-file option for published files.
+- Browser keyboard focus handling and stable overlay through navigation.
+- Retain app package/signing identity and upstream credits. Published following maintainer approval.
+
 ## 1.0.0-beta.2
 
 - Refine glass materials and press animations; keep glass toggle.

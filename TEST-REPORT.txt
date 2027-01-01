@@ -1,31 +1,37 @@
-Prism Mobile 1.0.0-beta.2 — Build and test report
-2027-01-01 (IST)
+SpectraDown 1.0.0-beta.3 — APPROVED BUILD / PUBLIC RELEASE
+Android 8+ (API 26), ARM64, target API 35
+App ID dev.prism.mobile / versionCode 10003 (upgrade from Beta 2).
+ 
+Validated:
+- React/Vite production build succeeded.
+- Android resource compilation, Java compilation, D8 and APK packaging succeeded.
+- APK ZIP integrity, 16 KiB alignment, signature verification succeeded.
+- Beta 2 and Beta 3 signing certificate SHA-256 matches:
+  fac1f1cb8c7ef4aa1680120d273171b4c7b83adc52d0cb397b0d2f11246657aa
+- ARM64 Rust binary is identical to Beta 2. No signing keys in public source.
+- Launcher label and icon verified by Android packaging tools.
+- Logo A extracted from approved board; no design regeneration.
+- 23 JVM browser/release rule cases passed.
+- Phone-sized UI tests passed using a mocked Android bridge. These are not Android device tests.
+PASS first-run welcome, credits, browser default off, one settings icon
+PASS unwanted tap highlight disabled and touch swipe changes bottom tab
+PASS folder picker bridge, chosen folder display, restore public default (mocked)
+PASS glass on/off, appearance, and optional browser tab insertion
+PASS browser address keyboard typing persists across state polling and search submission
+PASS browser navigation, viewport bridge, blocker settings, capture handoff (mocked)
+PASS browser disable, ad-block toggle and own-repository updater flow
+PASS original download review, pause, clipboard and external share (mocked)
+PASS long press opens confirmation, cancellation keeps card, active deletion and completed keep-file option (mocked)
+PASS first-run welcome not repeated, saved browser settings, narrow screen, no JS errors
+ 
+Physical device acceptance checklist (not yet run; no connected Android device/emulator):
+1. Install over Beta 2 without uninstalling; check prior settings and download history.
+2. Choose folder (e.g. Documents/SpectraDown) in Settings > Downloads > Download location.
+   On Android 10+, default Downloads/SpectraDown requires no broad storage permission.
+   Android 11+ restricts picker access to the Downloads root, so use the default or choose an allowed subfolder.
+3. Download a small authorized test file and verify it appears in the selected folder after completion. Test pause/resume and retry after permission revocation; staged files remain private pending publication. During publication additional free space may be needed.
+4. Long-press the progress card for 550 ms. Cancel must preserve download. Delete an unfinished transfer; it should stop and clear partial files. For saved files test both keep-file and Delete file & remove. Revoked permissions should show an error, not silently drop the entry.
+5. Enable Browser, open Google, type in the webpage search field and submit. Also type in the app address bar. Verify keyboard focus survives site navigation and rotation. Native WebView/IME behavior cannot be verified by the host mock.
+6. Open About and check credits and logo. Check manual updater uses existing own repository only; do not publish until authorized.
 
-PASS: Vite production UI, Java compilation, D8, Android resource packaging.
-PASS: Signed APK v2/v3 verification and 16 KB native library alignment.
-PASS: Package dev.prism.mobile, versionCode 10002, versionName 1.0.0-beta.2.
-PASS: Android API 26–35 build configuration, arm64-v8a.
-PASS: Original Beta 1 signing certificate SHA-256 matches:
-fac1f1cb8c7ef4aa1680120d273171b4c7b83adc52d0cb397b0d2f11246657aa
-PASS: Native engine binary byte-for-byte matches Beta 1 (SHA-256):
-991d8399f19c247aae069512b08bca00ec4df41d42c6968cc914b15825f036a2
-PASS: APK archive integrity.
-PASS: 23 host Java checks for browser host rules, URL handling and release version ordering.
-PASS: 7 phone-sized Chromium UI scenario groups using a mocked Android bridge:
-first-run welcome, swipe gestures, appearance, optional browser navigation,
-blocker settings, mocked link capture, own-repository update review, original
-download review and pause, clipboard/share handoff and persistence.
-
-Beta 1 previously passed a host Rust-engine HTTP range download/pause/resume/hash
-integration test. Beta 2 reuses the identical engine binary; no new engine
-behavior was introduced or independently re-tested here.
-
-NOT TESTED: Real Android device/emulator launch or upgrade, Android WebView
-rendering and download interception, live ad blocking across real websites,
-physical swipe behavior, Android foreground service/storage/intent behavior,
-live GitHub release lookup/download/installation. No connected Android device
-was available. The test suite mocks the Android bridge, not these OS features.
-
-Browser ad blocking: 227 bundled host rules, custom hosts, site exceptions,
-conservative cosmetic filtering. No guarantee of all ads or authenticated downloads.
-Signing key/password remain private and are excluded from distributable source.
+Known limits: same as Beta 2; original native engine not rebuilt. Previously saved files are not moved automatically. Native storage/provider behavior and WebView focus need real-device tests. Android's folder permissions may be revoked by the user or provider. Process termination during a copy may leave an incomplete destination in an external provider. This report describes the pre-publication build; Tharan subsequently approved the APK after device testing.
