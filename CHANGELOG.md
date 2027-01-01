@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0-beta.4
+
+- Experimental magnet links and .torrent document import using libtorrent4j; torrent peer/seed stats, progress, pause/resume, file listing and export.
+- Full-screen browser toggle with address/search bar retained.
+- Manifest-based own-repo update checks with cache, backoff, APK checksum and manual fallback.
+- Same signing identity and package; beta 3 and earlier releases preserved.
+- Device acceptance testing pending; see test report.
+
 ## 1.0.0-beta.3
 
 - SpectraDown rebrand and selected logo A across launcher and app.

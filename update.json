@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "repo": "TechLearner007/Prism-Mobile",
+  "package": "dev.prism.mobile",
+  "abi": "arm64-v8a",
+  "tag": "v1.0.0-beta.4",
+  "page": "https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.4",
+  "apk": "https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.4/SpectraDown-1.0.0-beta.4-arm64.apk",
+  "sha256": "cdfa1e96dfdce8e7995ebc34db852c5952056a823799b591ed7df2b13702739c"
+}
