@@ -1,0 +1,9 @@
+SpectraDown Beta 4 integrates unmodified libtorrent4j 2.1.0-39 Maven artifacts.
+Java/JNI wrapper: https://github.com/aldenml/libtorrent4j
+Release artifacts: https://repo.maven.apache.org/maven2/org/libtorrent4j/
+Original authors and FrostWire MIT notices: libtorrent4j-LICENSE.md
+Underlying libtorrent: https://github.com/arvidn/libtorrent (BSD 3-Clause)
+Boost: https://www.boost.org/ (Boost Software License 1.0)
+OpenSSL 3.5.5: https://github.com/openssl/openssl/tree/openssl-3.5.5 (Apache-2.0)
+Native runtime notices are retained separately from the original Prism engine.
+The package fetch script pins and checks SHA-256 for both distributed Maven artifacts.

@@ -1,0 +1,12 @@
+PASS first-run welcome, credits, browser default off, one settings icon
+PASS unwanted tap highlight disabled and touch swipe changes bottom tab
+PASS folder picker bridge, chosen folder display, restore public default (mocked)
+PASS glass on/off, appearance, and optional browser tab insertion
+PASS browser address keyboard typing persists across state polling and search submission
+PASS browser full-screen toggle keeps address bar, expands viewport, restores tabs
+PASS browser navigation, viewport bridge, blocker settings, capture handoff (mocked)
+PASS browser disable, ad-block toggle and own-repository updater flow
+PASS magnet review, torrent import control and native add handoff (mocked)
+PASS original download review, pause, clipboard and external share (mocked)
+PASS long press opens confirmation, cancellation keeps card, active deletion and completed keep-file option (mocked)
+PASS first-run welcome not repeated, saved browser settings, narrow screen, no JS errors

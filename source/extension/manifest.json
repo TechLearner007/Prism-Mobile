@@ -1,0 +1,10 @@
+{
+  "manifest_version": 2,
+  "name": "SpectraDown Link Capture",
+  "version": "1.0.0",
+  "description": "Send the current URL or a direct link to the unofficial SpectraDown Android app, with confirmation.",
+  "permissions": ["activeTab", "contextMenus"],
+  "browser_action": {"default_title": "Send to SpectraDown", "default_popup": "popup.html"},
+  "background": {"scripts": ["background.js"]},
+  "browser_specific_settings": {"gecko": {"id": "mobile-capture@prism-unofficial.local", "strict_min_version": "120.0"}}
+}

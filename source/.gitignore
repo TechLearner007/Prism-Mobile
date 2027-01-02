@@ -1,0 +1,16 @@
+.build/
+output/
+dist/
+node_modules/
+target/
+*.apk
+*.idsig
+*.jks
+*.p12
+*.keystore
+signing-password.txt
+.env
+
+# F-Droid build outputs and local dependency cache
+.fdroid-build/
+.fdroid-cache/

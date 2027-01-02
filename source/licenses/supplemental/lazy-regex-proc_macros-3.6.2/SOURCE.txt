@@ -1,0 +1,2 @@
+https://github.com/Canop/lazy-regex/tree/3263b3380ef7ca68f134340a44da87b34311edb8
+License texts from the exact crate source revision, identified via .cargo_vcs_info.json.

@@ -1,0 +1,15 @@
+[package]
+name = "prism-mobile-native"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+[lib]
+name = "prism_mobile"
+crate-type = ["cdylib","rlib"]
+[dependencies]
+prism-engine = { path = "../crates/prism-engine" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+jni = "0.21"

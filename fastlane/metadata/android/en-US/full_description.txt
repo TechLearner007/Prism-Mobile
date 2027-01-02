@@ -1,0 +1,14 @@
+SpectraDown is an independent Android port of Prism Download Manager. Download files over HTTP(S) or FTP(S), manage multiple transfers, pause and resume, review checksums, and choose a destination using Android's folder picker.
+
+• Segmented direct downloads, queues and transfer statistics.
+• Optional built-in browser with host-based ad and tracker filtering.
+• Send direct URLs from other Android apps through the Share menu.
+• Optional browser full-screen mode retains the search/address bar.
+• Experimental BitTorrent magnet and .torrent document import, peer counts and pause/resume. Real Android peer transfers still require acceptance testing.
+• No account required, no in-app advertising or telemetry.
+
+Android 8.0+ on ARM64 devices. Android 8/9 users should select a writable destination folder first. Only download or share material you are authorized to distribute.
+
+Original Prism developer Jan Sechovec and contributors; independent Android port maintained by Tharan Brad with ChatGPT development assistance. MIT-licensed port; third-party notices included.
+
+Screenshots are phone-sized UI test previews, not physical-device captures.

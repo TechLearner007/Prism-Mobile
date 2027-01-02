@@ -1,0 +1,125 @@
+// Adapted from upstream Prism Visuals.tsx, MIT license.
+import { useId } from "react";
+import { smoothPath } from "./ring";
+import { formatBytes, formatSpeed } from "./mobile-format";
+type ProgressState = "active"|"paused"|"queued"|"completed"|"error";
+type SegmentInfo = {start:number;end:number;pos:number;speed:number;state:string};
+const t=(s:string, v:Record<string,unknown>={})=>s.replace(/\{(\w+)\}/g,(_,k)=>String(v[k]??""));
+export function ProgressBar({ value, state, size, label }: { value: number | null; state: ProgressState; size?: "thin" | "thick" | "xl"; label?: string }) {
+  const indeterminate = value == null && state === "active";
+  return (
+    <div
+      className={`progress${size ? ` progress--${size}` : ""}`}
+      data-state={indeterminate ? "indeterminate" : state}
+      style={{ ["--value" as string]: String(value ?? 0) }}
+      role="progressbar"
+      aria-label={label}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-valuenow={value == null ? undefined : Math.round(value * 100)}
+    >
+      <div className="progress__fill" />
+    </div>
+  );
+}
+
+
+export function SpeedChart({ samples, height = 160, labels = true }: { samples: number[]; height?: number; labels?: boolean }) {
+  const id = useId().replace(/:/g, "");
+  const W = 300;
+  const H = 100;
+  const max = niceMax(Math.max(...samples, 1));
+  const { line, area } = smoothPath(samples.length > 1 ? samples : [0, 0], W, H, max / 1.1, 3);
+  const last = samples[samples.length - 1] ?? 0;
+  const lastY = H - 3 - (last / max) * (H - 6);
+  const ticks = [0.25, 0.5, 0.75, 1];
+  return (
+    <div className="chart" style={{ height }}>
+      {labels &&
+        ticks.map((tick) => (
+          <span key={tick} className="chart__ylab" style={{ top: `${(1 - tick) * 100}%` }}>
+            {formatBytes(max * tick, 0).replace(" ", " ")}/s
+          </span>
+        ))}
+      <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id={`${id}a`} x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="var(--accent)" stopOpacity=".38" />
+            <stop offset="1" stopColor="var(--accent)" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        {ticks.map((tick) => (
+          <path key={tick} d={`M0 ${H - tick * H}H${W}`} stroke="var(--divider)" vectorEffect="non-scaling-stroke" />
+        ))}
+        <path d={area} fill={`url(#${id}a)`} />
+        <path d={line} fill="none" stroke="var(--accent)" strokeWidth="1.75" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      </svg>
+      {samples.length > 1 && <span className="chart__dot" style={{ top: `${(lastY / H) * 100}%` }} />}
+      <span className="sr-only">{t("Current speed {speed}", { speed: formatSpeed(last) })}</span>
+    </div>
+  );
+}
+
+function niceMax(v: number): number {
+  const mb = 1024 * 1024;
+  const steps = [256 * 1024, 512 * 1024, mb, 2 * mb, 4 * mb, 5 * mb, 10 * mb, 20 * mb, 25 * mb, 40 * mb, 50 * mb, 80 * mb, 100 * mb, 200 * mb, 400 * mb, 1000 * mb];
+  return steps.find((s) => s >= v * 1.05) ?? v * 1.2;
+}
+
+
+const spectrum = (i: number) => `var(--spectrum-${(i % 8) + 1})`;
+
+/** Whole-file map: each segment occupies its range (bytes, or — for HLS/DASH — a position
+ *  among the media segments); the filled part is coloured per connection. */
+export function FileMap({ segments, size, unit = "bytes" }: { segments: SegmentInfo[]; size: number; unit?: "bytes" | "segments" }) {
+  const total = unit === "segments" ? segments.length : size;
+  if (!total || !segments.length) return <div className="segbar" />;
+  return (
+    <div className="segbar" role="img" aria-label={t("{count} segments", { count: segments.length })}>
+      {segments.map((s, i) => {
+        const span = Math.max(1, s.end - s.start);
+        return (
+          <span
+            key={i}
+            className="segbar__seg"
+            data-active={s.state === "active" && s.pos < s.end}
+            style={{
+              ["--a" as string]: s.start / total,
+              ["--b" as string]: s.end / total,
+              ["--p" as string]: Math.min(1, (s.pos - s.start) / span),
+              ["--c" as string]: spectrum(i),
+            }}
+          />
+        );
+      })}
+    </div>
+  );
+}
+
+
+export function ConnectionLanes({ segments, max, unit = "bytes" }: { segments: SegmentInfo[]; max?: number; unit?: "bytes" | "segments" }) {
+  const active = segments.filter((s) => s.state === "active");
+  const shown = max ? active.slice(0, max) : active;
+  if (!active.length) return <p className="lanes__empty">{t("No active connections.")}</p>;
+  return (
+    <div className="lanes">
+      {shown.map((s, i) => {
+        const span = Math.max(1, s.end - s.start);
+        const f = Math.min(1, (s.pos - s.start) / span);
+        return (
+          <div key={i} className="lane" style={{ ["--c" as string]: spectrum(i) }}>
+            <span className="lane__id">{String(i + 1).padStart(2, "0")}</span>
+            <span className="lane__track">
+              <span className="lane__fill" style={{ transform: `scaleX(${f})` }} />
+              <span className="lane__head" style={{ left: `calc(${f * 100}% - 1px)` }} />
+            </span>
+            <span className="lane__range">{unit === "segments" ? t("Segment {number}", { number: s.start + 1 }) : `${formatBytes(s.start)}–${formatBytes(s.end)}`}</span>
+            {/* The engine measures speed per connection, not per media segment. */}
+            <span className="lane__speed">{unit === "segments" ? "" : formatSpeed(s.speed)}</span>
+          </div>
+        );
+      })}
+      {max && active.length > max && <p className="lanes__more">{t("+ {count} more connections", { count: active.length - max })}</p>}
+    </div>
+  );
+}

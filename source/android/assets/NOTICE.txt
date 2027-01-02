@@ -1,0 +1,9 @@
+SpectraDown is an unofficial Android adaptation of Prism 1.4.6.
+Upstream copyright (c) 2026 Jan Sechovec and Prism contributors.
+Original source: https://github.com/FortoGraphy/prism-download-manager
+Revision: 106dc8f027d18613f52f035e5fb86046e57429c0.
+Original MIT license and font licenses are included in this APK.
+The Android bridge, responsive React shell and extension are modifications, not official releases.
+Application Rebuild and ported by GPT / Tharan.
+Beta 2 optional browser and updater are independent Android port modifications.
+Release repository: https://github.com/TechLearner007/Prism-Mobile

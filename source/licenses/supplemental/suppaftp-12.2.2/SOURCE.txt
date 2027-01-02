@@ -1,0 +1,2 @@
+https://github.com/veeso/suppaftp/tree/927f03cd78fb860d969fce3e34951e06172a0a68
+License texts from the exact crate source revision, identified via .cargo_vcs_info.json.

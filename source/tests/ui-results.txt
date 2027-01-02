@@ -1,0 +1,7 @@
+PASS first-run welcome, credits, browser default off, one settings icon
+PASS unwanted tap highlight disabled and touch swipe changes bottom tab
+PASS glass on/off, appearance, and optional browser tab insertion
+PASS browser navigation, viewport bridge, blocker settings, capture handoff (mocked)
+PASS browser disable, ad-block toggle and own-repository updater flow
+PASS original download review, pause, clipboard and external share (mocked)
+PASS first-run welcome not repeated, saved browser settings, narrow screen, no JS errors

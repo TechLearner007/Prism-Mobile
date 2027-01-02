@@ -1,0 +1,66 @@
+PASS generated and parsed multi-file .torrent
+PASS seed-mode handle for generated original bytes
+Seed listen port 0; leecher 0
+PASS magnet hash matches torrent metadata
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+metadata state DOWNLOADING_METADATA peers 0 candidates 0 seed peers 0
+Exception in thread "main" java.lang.AssertionError: magnet metadata fetched from a real peer
+	at TorrentPeerTest.ok(TorrentPeerTest.java:10)
+	at TorrentPeerTest.main(TorrentPeerTest.java:42)

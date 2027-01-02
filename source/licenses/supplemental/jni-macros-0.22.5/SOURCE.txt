@@ -1,0 +1,2 @@
+https://github.com/jni-rs/jni-rs/tree/f396f5a9d21583e62df38d78bb66b705167bdde3
+License texts from the exact crate source revision, identified via .cargo_vcs_info.json.

@@ -1,0 +1,24 @@
+PASS bundled advertising and tracking host rules
+PASS subdomain advertising filter
+PASS advertising script filter
+PASS do not block normal downloads by a substring
+PASS correct suffix matching
+PASS per-site exception covers subdomains
+PASS global off disables blocking
+PASS custom host validation and deduplication
+PASS address normalization
+PASS Google search encoding
+PASS signed URL preserved
+PASS reject unsafe or app-private navigation: javascript
+PASS reject unsafe or app-private navigation: file
+PASS reject unsafe or app-private navigation: content
+PASS reject unsafe or app-private navigation: intent
+PASS reject unsafe or app-private navigation: data
+PASS reject unsafe or app-private navigation: https
+PASS reject unsafe or app-private navigation: https
+PASS reject unsafe or app-private navigation: https
+PASS numeric beta ordering
+PASS stable newer than beta
+PASS minor version ordering
+PASS reject unrelated release tags
+Total 23 passed; 227 unique host rules

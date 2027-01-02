@@ -1,0 +1,1 @@
+Experimental BitTorrent support for magnet links and local .torrent files. Browser full-screen toggle retains the address bar. Own-repository update manifest replaces GitHub REST queries. Live peer transfer and Android storage export require device acceptance tests.
