@@ -24,6 +24,18 @@
 
 > **Beta 8 — 1.0.0-beta.8** · 2 January 2027 · 27.30 MiB · ARM64 · Pre-release. The maintainer has successfully tested this version on his Android phone. Upgrade directly from compatible signed versions without uninstalling.
 
+## Beta 9 — External browser integration (release pending)
+
+The tested Beta 9 build implements the Firefox and Vivaldi feature request from [@peerkaiser8-create](https://github.com/peerkaiser8-create) in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1).
+
+- Android HTTP(S) download handoff, with the URL and optional browser-provided file name prefilled in the download confirmation screen.
+- Review the destination and settings before tapping Start download.
+- **Firefox:** Settings → Download Settings → Manage downloads with another app, then select SpectraDown when offered.
+- **Vivaldi:** Settings → Downloads → External download manager → SpectraDown.
+- Android Share remains available as a fallback. Browser authentication cookies are not transferred.
+
+The maintainer reports successful phone testing. The signed Beta 9 APK and full source are ready but not yet published. The release download links and update manifest below still point to Beta 8 until the new assets are available.
+
 ## See it in action
 
 Four silent, looping demonstrations captured from the actual Beta 8 UI running in a phone-sized browser test harness with representative sample data. They demonstrate the interface, not physical-device recordings or real network transfers. Android permission screens, live WebView thumbnails and sound playback require a real device.
