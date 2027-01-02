@@ -36,45 +36,20 @@ The tested Beta 9 build implements the Firefox and Vivaldi feature request from 
 
 The maintainer reports successful phone testing. The signed Beta 9 APK and full source are now published. The download links and in-app update manifest point to Beta 9. External-handler availability depends on browser versions and file types.
 
-## Screenshots
+## See it in action
 
-Liquid Glass interface previews captured from the Beta 8 browser test harness using representative sample data. Select any screenshot to view its original PNG (390 × 844). These are interface previews, not physical-device screenshots; the current Beta 9 release is described above.
+Four silent, looping demonstrations captured from the actual Beta 8 UI running in a phone-sized browser test harness with representative sample data. They demonstrate the interface, not physical-device recordings or real network transfers. Android permission screens, live WebView thumbnails and sound playback require a real device.
 
 <table>
   <tr>
-    <td align="center"><strong>Download review</strong><br><a href="docs/beta8/download-review.png"><img src="docs/beta8/download-review.png" width="300" alt="Reviewing a download before starting"></a></td>
-    <td align="center"><strong>AMOLED</strong><br><a href="docs/beta8/amoled.png"><img src="docs/beta8/amoled.png" width="300" alt="Pure black appearance settings"></a></td>
+    <td align="center"><strong>Glass launch &amp; download review</strong><br><img src="docs/beta8/demo-launch.gif" width="236" alt="Animated splash, clipboard sheet and link review"><br><a href="docs/beta8/demo-launch.mp4">MP4 version</a></td>
+    <td align="center"><strong>AMOLED &amp; personalization</strong><br><img src="docs/beta8/demo-appearance.gif" width="236" alt="Switching AMOLED, fonts and toggle styles"><br><a href="docs/beta8/demo-appearance.mp4">MP4 version</a></td>
   </tr>
   <tr>
-    <td align="center"><strong>Browser</strong><br><a href="docs/beta8/browser.png"><img src="docs/beta8/browser.png" width="300" alt="Browser start screen"></a></td>
-    <td align="center"><strong>Tabs</strong><br><a href="docs/beta8/tabs.png"><img src="docs/beta8/tabs.png" width="300" alt="Normal and private tab controls, sample tab placeholders"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Clipboard review</strong><br><a href="docs/beta8/clipboard.png"><img src="docs/beta8/clipboard.png" width="300" alt="Glass clipboard dialog"></a></td>
-    <td align="center"><strong>Media links</strong><br><a href="docs/beta8/media.png"><img src="docs/beta8/media.png" width="300" alt="Media link review"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Permissions</strong><br><a href="docs/beta8/permissions.png"><img src="docs/beta8/permissions.png" width="300" alt="Permission management"></a></td>
-    <td align="center"><strong>Sounds</strong><br><a href="docs/beta8/sounds.png"><img src="docs/beta8/sounds.png" width="300" alt="Notification tone settings"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Glass splash</strong><br><a href="docs/beta8/splash.png"><img src="docs/beta8/splash.png" width="300" alt="SpectraDown glass splash"></a></td>
-    <td></td>
+    <td align="center"><strong>Browser tabs &amp; media</strong><br><img src="docs/beta8/demo-browser.gif" width="236" alt="Tab list, private tabs, media review and download glow"><br><a href="docs/beta8/demo-browser.mp4">MP4 version</a></td>
+    <td align="center"><strong>Permission &amp; notification center</strong><br><img src="docs/beta8/demo-permissions.gif" width="236" alt="Permissions and notification sound selection"><br><a href="docs/beta8/demo-permissions.mp4">MP4 version</a></td>
   </tr>
 </table>
-
-[Browse the original gallery files](docs/beta8).
-
-## Demo videos
-
-Watch the short, silent Beta 8 interface walkthroughs on demand. The original demos were captured at 6 FPS; MP4 is the preferred viewing format, while GIF versions remain available for reference. These demonstrations do not show actual network transfers, Android permission dialogs, live WebView thumbnails or sound playback.
-
-| Walkthrough | MP4 | GIF |
-| :--- | :---: | :---: |
-| Glass launch & download review | [Watch](docs/beta8/demo-launch.mp4) | [View GIF](docs/beta8/demo-launch.gif) |
-| AMOLED & personalization | [Watch](docs/beta8/demo-appearance.mp4) | [View GIF](docs/beta8/demo-appearance.gif) |
-| Browser tabs & media | [Watch](docs/beta8/demo-browser.mp4) | [View GIF](docs/beta8/demo-browser.gif) |
-| Permission & notification center | [Watch](docs/beta8/demo-permissions.mp4) | [View GIF](docs/beta8/demo-permissions.gif) |
 
 ## Features retained from Beta 8
 
@@ -87,6 +62,28 @@ Watch the short, silent Beta 8 interface walkthroughs on demand. The original de
 | **Permission center** | Check notifications and scoped folder access; no unnecessary phone, microphone or broad audio permission. |
 | **Notifications** | Four CC0 interface tones, preview controls, separate completion/failure choices and Android channel sound settings. |
 | **Download control** | Settings Plus, speed presets, parallel transfer limits, category folders, torrent defaults, Wi-Fi/charging/battery-saver rules, storage statistics, preference backup and restore. |
+
+## Screenshot gallery
+
+<table>
+  <tr>
+    <td align="center"><strong>Glass splash</strong><br><img src="docs/beta8/splash.png" width="210" alt="SpectraDown glass splash"></td>
+    <td align="center"><strong>Clipboard review</strong><br><img src="docs/beta8/clipboard.png" width="210" alt="Glass clipboard dialog"></td>
+    <td align="center"><strong>Download review</strong><br><img src="docs/beta8/download-review.png" width="210" alt="Reviewing a download before starting"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Browser</strong><br><img src="docs/beta8/browser.png" width="210" alt="Browser start screen"></td>
+    <td align="center"><strong>Tabs</strong><br><img src="docs/beta8/tabs.png" width="210" alt="Normal and private tab controls, sample tab placeholders"></td>
+    <td align="center"><strong>Media links</strong><br><img src="docs/beta8/media.png" width="210" alt="Media link review"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>AMOLED</strong><br><img src="docs/beta8/amoled.png" width="210" alt="Pure black appearance settings"></td>
+    <td align="center"><strong>Permissions</strong><br><img src="docs/beta8/permissions.png" width="210" alt="Permission management"></td>
+    <td align="center"><strong>Sounds</strong><br><img src="docs/beta8/sounds.png" width="210" alt="Notification tone settings"></td>
+  </tr>
+</table>
+
+[Browse all gallery files](docs/beta8)
 
 ## What you can do
 
