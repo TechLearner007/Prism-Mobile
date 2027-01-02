@@ -1,0 +1,53 @@
+SpectraDown 1.0.0-beta.6 — private Liquid Glass preview
+2 January 2027
+
+Base: beta.5 source from original F-Droid preparation bundle, branch head 81cd1721f08584d62477b81b1a7186191ba59b93.
+Original package: dev.prism.mobile. App name and original launcher artwork: SpectraDown.
+Version code 10006; minSdk 26; targetSdk 35; compileSdk 36; arm64-v8a.
+UI: DeepSeek's supplied glass.css and magnifier.ts copied byte-for-byte, splash markup reused with SpectraDown name, exact new page and nav animations. Beta.5 delete-click guard and own-repository updater retained intentionally.
+Credits: retained upstream copyright and project developer; included DeepSeek design assistance in About.
+Build: npm/Vite compiled 433 modules with the original lockfile-matched installed dependencies; Android Java sources rebuilt with JDK 21, aapt2, d8; original beta.5 native libraries copied byte-for-byte (verified). Maven dependency hashes verified.
+APK: v2/v3 signatures verified, 16 KB alignment check passed, valid ZIP, application metadata verified. Original beta.5 certificate matches the new APK:
+fac1f1cb8c7ef4aa1680120d273171b4c7b83adc52d0cb397b0d2f11246657aa
+Native libs: libprism_mobile.so SHA-256 18510405edbec4628da26ce38a49b95b30c48ac4e55a427dd80039b5fd4b7205
+libtorrent4j.so SHA-256 6428158f8e012f048f85eb790317e55cf8557ba4018d53e543e86dd9c25cef2f
+JS syntax check passed. JVM test cases below.
+The browser-harness regression test could not run because the environment's Chromium executable was missing its underlying binary. No real Android device was attached. On-device visuals, smoothness, Android update/install, transfers and battery use remain unverified. No claim of an independently reproducible beta.6 build. Nothing uploaded to GitHub or F-Droid.
+PASS bundled advertising and tracking host rules
+PASS subdomain advertising filter
+PASS advertising script filter
+PASS do not block normal downloads by a substring
+PASS correct suffix matching
+PASS per-site exception covers subdomains
+PASS global off disables blocking
+PASS custom host validation and deduplication
+PASS address normalization
+PASS Google search encoding
+PASS signed URL preserved
+PASS reject unsafe or app-private navigation: javascript
+PASS reject unsafe or app-private navigation: file
+PASS reject unsafe or app-private navigation: content
+PASS reject unsafe or app-private navigation: intent
+PASS reject unsafe or app-private navigation: data
+PASS reject unsafe or app-private navigation: https
+PASS reject unsafe or app-private navigation: https
+PASS reject unsafe or app-private navigation: https
+PASS numeric beta ordering
+PASS stable newer than beta
+PASS minor version ordering
+PASS reject unrelated release tags
+Total 23 passed; 227 unique host rules
+PASS manual releases page
+PASS own release tag
+PASS own ARM64 APK
+PASS matching asset and tag
+PASS mismatched tag
+PASS foreign repository rejected
+PASS lookalike host rejected
+PASS HTTP rejected
+PASS unexpected query rejected
+PASS wrong ABI rejected
+PASS traversal rejected
+PASS encoded path rejected
+PASS numeric beta comparison
+Total 13 passed

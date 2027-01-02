@@ -1,0 +1,3 @@
+001a186c9c33217a9206ff693544fc03e2e7e3ca0564c9840a0fa185b380213e  SpectraDown-1.0.0-beta.6-LG-arm64.apk
+62c430be8b34e4af8dc494c67947d118303c4a97c5aa00e70049d89d6ae6c9d0  SpectraDown-1.0.0-beta.6-LG-source.zip
+7ff43550e830bb5da3c8d01ca648460fe343034ccdfa3fc3ae9b0b685ea7fa16  SpectraDown-1.0.0-beta.6-LG-TEST-REPORT.txt
