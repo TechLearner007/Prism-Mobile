@@ -31,7 +31,7 @@ function IconBtn({icon,label,onClick,primary=false}:{icon:IconName,label:string,
 function Status({j}:{j:Job}){return <span className={"status-pill "+tone(j.status)}><i/>{label(j.status)}</span>}
 const defaults={theme:"dark",accent:"prism",blur:true,connections:8,concurrency:2,limit:0,browser:false,adblock:true,browserFullscreen:false};
 type Page="downloads"|"browser"|"integration"|"settings";
-const VERSION="1.0.0-beta.4";
+const VERSION="1.0.0-beta.5";
 function getSettings(){try{return {...defaults,...JSON.parse(localStorage.getItem("prism.mobile.settings")||"{}")}}catch{return defaults}}
 function App(){
   const [snap,setSnap]=useState<Snap>(initial),[settings,setSettings]=useState(getSettings);
@@ -57,6 +57,9 @@ function App(){
   const [torrentReview,setTorrentReview]=useState<any>(null);
   const [url,setUrl]=useState(""),[name,setName]=useState(""),[connections,setConnections]=useState(settings.connections),[hash,setHash]=useState(""),[advanced,setAdvanced]=useState(false);
   const [deleteId,setDeleteId]=useState<string|null>(null),[pendingDelete,setPendingDelete]=useState<string|null>(null);
+  // A touch release that opened the sheet must not activate any of its controls.
+  const deletePress=useRef<EventTarget|null>(null);
+  const deleteClickTarget=(target:EventTarget|null)=>target instanceof Element?(target.closest("button")??target):null;
   const hold=useRef<{id:string;x:number;y:number;timer:number}|null>(null),held=useRef(false);
   const clearHold=()=>{if(hold.current){clearTimeout(hold.current.timer);hold.current=null}};
   const startHold=(e:React.PointerEvent,j:Job)=>{clearHold();held.current=false;if(j.deleting||(e.target as HTMLElement).closest("button"))return;const id=j.id;hold.current={id,x:e.clientX,y:e.clientY,timer:window.setTimeout(()=>{held.current=true;hold.current=null;setDeleteId(id)},550)}};
@@ -64,6 +67,7 @@ function App(){
   const openDetail=(id:string)=>{if(!held.current)setDetail(id);held.current=false};
   const storage=snap.storage??{ok:true,ready:true,custom:false,location:"Downloads/SpectraDown",hint:"Completed files are saved outside Android/data."};
   const deleteJob=snap.jobs.find(j=>j.id===deleteId);
+  useEffect(()=>{deletePress.current=null},[deleteId]);
   const [toast,setToast]=useState(""),[busy,setBusy]=useState(false);
   const notify=(s:string)=>{setToast(s);window.setTimeout(()=>setToast(t=>t===s?"":t),3400)};
   const refresh=()=>{const r=command({op:"list"});if(r.ok)setSnap(r);else if(r.error&&!window.PrismAndroid)setSnap(initial)};
@@ -193,7 +197,7 @@ function App(){
       {dialog==="add"&&!torrentInput&&<><button className="link-action" onClick={()=>setAdvanced(!advanced)}><Icon name={advanced?"chevron-up":"chevron-down"} size={16}/> Advanced options</button>{advanced&&<label className="field">Expected SHA-256 (optional)<input value={hash} onChange={e=>setHash(e.target.value)} placeholder="64 hexadecimal characters"/></label>}</>}
       <div className="sheet-actions"><button className="big-button" onClick={()=>setDialog(null)}>Cancel</button><button className="primary big-button" disabled={busy||!url.trim()||(localTorrent&&!torrentReview?.ok)} onClick={add}><Icon name="download" size={19}/> {dialog==="batch"?"Download batch":"Start download"}</button></div>
     </motion.div></motion.div>}</AnimatePresence>
-    <AnimatePresence>{deleteJob&&<motion.div className="scrim-mobile" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setDeleteId(null)}><motion.section className="add-sheet glass-strong delete-sheet" role="dialog" aria-modal="true" aria-label="Delete download" initial={{y:40,opacity:0}} animate={{y:0,opacity:1}} exit={{y:40,opacity:0}} onClick={e=>e.stopPropagation()}><div className="sheet-handle"/><div className="panel-title"><h2>Delete download?</h2><IconBtn icon="close" label="Close" onClick={()=>setDeleteId(null)}/></div><p className="delete-filename">{deleteJob.name}</p><p className="muted">{deleteJob.uri?"Choose whether to keep the saved file or delete it from your device.":"This stops the transfer and permanently deletes its temporary or completed file."}</p><div className="delete-actions">{deleteJob.status==="completed"&&deleteJob.uri&&<button className="big-button" disabled={!!pendingDelete} onClick={()=>requestDeletion(true)}>Remove from list · keep file</button>}<button className="big-button danger-button" disabled={!!pendingDelete} onClick={()=>requestDeletion(false)}><Icon name="delete" size={18}/>{deleteJob.uri?"Delete file & remove":"Delete download & file"}</button><button className="big-button" onClick={()=>setDeleteId(null)}>Cancel</button></div></motion.section></motion.div>}</AnimatePresence>
+    <AnimatePresence>{deleteJob&&<motion.div className="scrim-mobile" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onPointerDownCapture={e=>{deletePress.current=deleteClickTarget(e.target)}} onPointerCancelCapture={()=>{deletePress.current=null}} onClickCapture={e=>{const pressed=deletePress.current;deletePress.current=null;if(e.detail!==0&&pressed!==deleteClickTarget(e.target)){e.preventDefault();e.stopPropagation()}}} onClick={()=>setDeleteId(null)}><motion.section className="add-sheet glass-strong delete-sheet" role="dialog" aria-modal="true" aria-label="Delete download" initial={{y:40,opacity:0}} animate={{y:0,opacity:1}} exit={{y:40,opacity:0}} onClick={e=>e.stopPropagation()}><div className="sheet-handle"/><div className="panel-title"><h2>Delete download?</h2><IconBtn icon="close" label="Close" onClick={()=>setDeleteId(null)}/></div><p className="delete-filename">{deleteJob.name}</p><p className="muted">{deleteJob.uri?"Choose whether to keep the saved file or delete it from your device.":"This stops the transfer and permanently deletes its temporary or completed file."}</p><div className="delete-actions">{deleteJob.status==="completed"&&deleteJob.uri&&<button className="big-button" disabled={!!pendingDelete} onClick={()=>requestDeletion(true)}>Remove from list · keep file</button>}<button className="big-button danger-button" disabled={!!pendingDelete} onClick={()=>requestDeletion(false)}><Icon name="delete" size={18}/>{deleteJob.uri?"Delete file & remove":"Delete download & file"}</button><button className="big-button" onClick={()=>setDeleteId(null)}>Cancel</button></div></motion.section></motion.div>}</AnimatePresence>
   <AnimatePresence>{toast&&<motion.div className="mobile-toast glass-strong" initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} exit={{opacity:0,y:15}} role="status">{toast}</motion.div>}</AnimatePresence>
   </div>
 }

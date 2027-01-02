@@ -1,0 +1,1 @@
+Fix long-press deletion confirmation closing on release. F-Droid preparation candidate; torrent, optional full-screen browser and existing download features retained.

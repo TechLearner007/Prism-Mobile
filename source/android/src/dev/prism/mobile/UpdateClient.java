@@ -17,7 +17,7 @@ final class UpdateClient {
         Properties p=new Properties();try(InputStream in=ctx.getAssets().open("release.properties")){p.load(in);}catch(Exception ignored){}
         String ownerRepo=p.getProperty("repo","");
         repo=ownerRepo.equals("TechLearner007/Prism-Mobile")?ownerRepo:"";
-        version=p.getProperty("version","1.0.0-beta.4");
+        version=p.getProperty("version","1.0.0-beta.5");
         cache=ctx.getSharedPreferences("spectradown-update-manifest",Context.MODE_PRIVATE);
     }
     String releases(){return repo.isEmpty()?"":"https://github.com/"+repo+"/releases";}
