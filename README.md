@@ -11,6 +11,10 @@
 
 SpectraDown (formerly Prism Mobile) brings the Prism download engine and a dark, glass-inspired interface to Android. The source is based on [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager), revision [106dc8f](https://github.com/FortoGraphy/prism-download-manager/tree/106dc8f027d18613f52f035e5fb86046e57429c0) (Prism 1.4.6). It is unofficial and independent of the original project.
 
+## F-Droid preparation
+
+The separate preparation branch includes an extracted source tree and an unsigned build recipe. See [F-Droid readiness and verification](fdroid/README.md). Not yet submitted or accepted.
+
 ## Version 1.0.0 Beta 4 — experimental
 
 - Magnet links and .torrent document import through the native libtorrent4j engine alongside the existing HTTP(S)/FTP(S) engine. Peer/seed statistics, pause/resume, and completed-file export.

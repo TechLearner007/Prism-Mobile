@@ -1,0 +1,63 @@
+Categories:
+  - Download
+License: MIT
+AuthorName: Tharan Brad
+AuthorWebSite: https://github.com/TechLearner007
+WebSite: https://github.com/TechLearner007/Prism-Mobile
+SourceCode: https://github.com/TechLearner007/Prism-Mobile
+IssueTracker: https://github.com/TechLearner007/Prism-Mobile/issues
+Changelog: https://github.com/TechLearner007/Prism-Mobile/releases
+
+AutoName: SpectraDown
+
+RepoType: git
+Repo: https://github.com/TechLearner007/Prism-Mobile.git
+
+Builds:
+  - versionName: 1.0.0-beta.4
+    versionCode: 10004
+    disable: Candidate only; real Android torrent transfer and reproducible upstream
+      signing not yet verified.
+    commit: 6b1f597d1dba2a298bba9719a8c1d052bb17cad5
+    subdir: source
+    sudo:
+      - apt-get update
+      - apt-get install -y build-essential cmake ninja-build rustup openjdk-21-jdk-headless
+        python3 zip unzip curl
+    output: output/SpectraDown-unsigned-arm64.apk
+    rm:
+      - SpectraDown-1.0.0-beta.3-LICENSES.zip
+      - SpectraDown-1.0.0-beta.3-source.zip
+      - SpectraDown-1.0.0-beta.4-LICENSES.zip
+      - SpectraDown-1.0.0-beta.4-source.zip
+    prebuild:
+      - rustup default 1.101.0
+      - rustup target add aarch64-linux-android
+      - sdkmanager "platforms;android-36" "build-tools;35.0.0"
+      - ./fdroid/install-node.sh
+      - export TORRENT_DEPS="$HOME/.cache/spectradown-torrent"
+      - ./fdroid/prepare.sh
+      - rm -rf ui/node_modules
+    scanignore:
+      - source/android/assets/THIRD-PARTY-LICENSES.zip
+    build:
+      - export TORRENT_DEPS="$HOME/.cache/spectradown-torrent"
+      - export PATH="$HOME/.local/spectradown-node-24.24.0/bin:$HOME/.cargo/bin:$PATH"
+      - cd ui
+      - npm ci --offline --ignore-scripts --no-audit --no-fund
+      - cd ..
+      - ./fdroid/build-unsigned.sh
+    ndk: 27.2.12479018
+
+MaintainerNotes: |
+  Experimental submission draft only. The source tree contains the original
+  port source. Historical source/license archives are removed solely from the
+  temporary F-Droid build checkout; published releases are untouched.
+  The scanignore item is a text-only archive of third-party license notices.
+  The two libtorrent4j Maven Central artifacts are pinned by SHA-256 and
+  must be accepted after dependency review. npm uses its checked-in lockfile.
+  Before enabling a release, verify the actual Android torrent transfer,
+  the official build and upstream-signed reproducibility. See source/fdroid/README.md.
+
+AutoUpdateMode: None
+UpdateCheckMode: None

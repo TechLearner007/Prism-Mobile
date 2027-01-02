@@ -1,0 +1,76 @@
+SPECTRADOWN F-DROID PREPARATION — 2 January 2027
+Candidate branch: fdroid-preparation
+App ID: dev.prism.mobile
+Source base: published 1.0.0-beta.4 (10004), ARM64, Android 8+
+Candidate source commit: 6b1f597d1dba2a298bba9719a8c1d052bb17cad5
+Status: preparation completed locally; NOT submitted to or accepted by F-Droid.
+
+VERIFIED
+- Recovered the exact published Beta 4 source and verified the release SHA-256.
+- Published source archive unpacked to source/ in the preparation branch.
+  309 files from the archive; original releases and main branch are unmodified.
+- No private signing key, compiled APK, build cache, or node_modules is included
+  in the added source tree. Existing historical release archives are preserved.
+- Created an unsigned build path separate from the original signed build.
+  Rust engine compiled from Cargo.lock, not copied from the previous APK.
+  Node 24.24.0, OpenJDK 21, Rust 1.101.0, Android API 36, build-tools 35.0.0,
+  NDK r27c; Maven Central libtorrent4j dependencies SHA-256 verified.
+- Two independently extracted source directories and separate Rust build
+  caches produced byte-for-byte identical unsigned APKs:
+  SHA-256 ecda303393a9e8fe9c3acc209d3d55f99737d1abc5957d2c14c5eaecd656ad2b
+  Size 27,684,193 bytes. This verifies local same-toolchain repeatability;
+  official F-Droid buildserver reproducibility is not yet established.
+- Android package/version/minSDK/targetSDK, ZIP integrity, APK 16 KiB
+  alignment, ARM64 native ELF 16 KiB PT_LOAD alignment verified.
+- F-Droid fdroidserver 2.4.6 metadata lint --format: exit 0 using official
+  category data (Download).
+- F-Droid clean-source scanner: 0 fatal problems after omitting the
+  four historical release ZIP files solely in the temporary build checkout.
+  The one exact scanignore is a license-text archive (639 entries, no
+  code/binary archive extensions). Original files remain in Git.
+- F-Droid APK scanner: exit 0 (known non-free class checks and signing-block
+  checks). A scanner pass does not prove complete license compliance.
+- 36 JVM rules: 23 browser/version and 13 update-manifest checks passed.
+- Store listing metadata, icon, changelog and four honest phone-sized
+  mocked UI previews created. Actual device screenshots are still desirable.
+
+BLOCKERS
+- The same 12-scenario mocked UI regression program passed 9 scenarios
+  on each of two fresh runs, including fullscreen, update flow and torrent
+  handoff. Both runs timed out on Cancel after the long-press delete dialog
+  appeared and disappeared. This is a repeatable test failure; the root
+  cause and actual Android behavior are not yet verified. Investigate
+  before proposing a stable release. Runtime code was intentionally not
+  modified during this packaging task.
+- Actual Android BitTorrent peer transfer, import, pause/resume and file
+  export remain unverified. Previous host peer test could not exchange
+  metadata. Test a legally distributable torrent on a phone.
+- The unsigned local build is NOT the historical signed Beta 4 APK:
+  classes.dex and libprism_mobile.so content differ, plus ZIP packaging.
+  Do not attach its signature to old Beta 4 or replace the existing release.
+  Prepare a distinct future version using the same deterministic recipe,
+  then independently verify that signed release matches an F-Droid rebuild.
+  Only the publicly known certificate digest may be shared.
+- The F-Droid build metadata is intentionally disabled until those
+  verification gates, a new release/tag, and dependency review are complete.
+  The two official Maven Central FLOSS library distributions
+  are pinned; maintainers decide whether they comply with inclusion policy.
+  F-Droid's official isolated buildserver has NOT built this app.
+- No F-Droid issue or merge request was submitted. The project's short
+  public-development history may require an exception or more time.
+- GitHub integration rejected creating the remote branch (HTTP 403).
+  User chose to push the local Git bundle themselves. No existing repo
+  branches, tags, releases or update manifest have been modified.
+
+NEXT
+1. Push the separate fdroid-preparation branch using the supplied script.
+2. Test the current app on an Android phone, resolve the regression if real,
+   and verify actual legally shareable torrent downloads.
+3. Make a new candidate release with a new versionCode and versionName;
+   use the deterministic unsigned build pipeline and existing private key.
+4. Confirm upstream-signed reproducibility with F-Droid's tooling, review
+   dependencies/licenses, get real device screenshots, and update metadata
+   to pin that new release commit.
+5. Enable the reviewed build recipe, set appropriate updater strategy and
+   submit it to fdroiddata or Requests for Packaging. Acceptance is F-Droid's
+   decision.
