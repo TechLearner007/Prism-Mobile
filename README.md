@@ -128,6 +128,14 @@ cd ui && npm ci && npm run build && cd ..
 
 The APK script fetches and verifies pinned libtorrent4j and AndroidX dependencies. Set your own private keystore and signing password through the documented environment variables. The original signing key is **not** distributed, so independently signed builds cannot update the published app in place.
 
+## Community contributors & acknowledgments
+
+Thank you to everyone who helps improve SpectraDown through feature requests, testing, feedback and bug reports.
+
+| Contributor | Contribution |
+| :--- | :--- |
+| [@peerkaiser8-create](https://github.com/peerkaiser8-create) | Proposed external download-manager integration for Firefox and Vivaldi in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1), implemented in the tested Beta 9 build. |
+
 ## Developer credits
 
 **Original developer:** Jan Sechovec and Prism contributors — [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager), original MIT-licensed source, based on [Prism 1.4.6 revision 106dc8f](https://github.com/FortoGraphy/prism-download-manager/tree/106dc8f027d18613f52f035e5fb86046e57429c0).
