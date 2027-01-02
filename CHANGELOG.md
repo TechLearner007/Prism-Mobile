@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0-beta.6 — Liquid Glass Edition
+
+- Liquid Glass theme, animated splash, press feedback and navigation transitions from DeepSeek-assisted source.
+- Retain beta.5 deletion protection, original download engines, app identity, signing certificate and own-repository updater.
+- Maintainer reported successful installation and operation. Pre-release; see beta.6 verification report.
+- Prior releases remain available.
+
 ## 1.0.0-beta.4
 
 - Experimental magnet links and .torrent document import using libtorrent4j; torrent peer/seed stats, progress, pause/resume, file listing and export.

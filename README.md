@@ -4,12 +4,20 @@
 <h1 align="center">SpectraDown</h1>
 <p align="center">An independent, open-source Android download manager based on Prism.</p>
 <p align="center">
-  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.4/SpectraDown-1.0.0-beta.4-arm64.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20APK-1.0.0%20BETA%204-8175EC?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download SpectraDown APK"></a>
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.6/SpectraDown-1.0.0-beta.6-LG-arm64.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20APK-1.0.0%20BETA%206-8175EC?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download SpectraDown APK"></a>
 </p>
-<p align="center"><strong><a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.4/SpectraDown-1.0.0-beta.4-arm64.apk">Direct APK download</a></strong> · Android 8.0+ · ARM64 · 26.4 MiB<br>
-<a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.4">Release notes and checksums</a> · <a href="SpectraDown-1.0.0-beta.4-source.zip">Full source</a> · <a href="LICENSE">MIT License</a></p>
+<p align="center"><strong><a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.6/SpectraDown-1.0.0-beta.6-LG-arm64.apk">Direct APK download</a></strong> · Android 8.0+ · ARM64 · 26.4 MiB<br>
+<a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.6">Release notes and checksums</a> · <a href="SpectraDown-1.0.0-beta.6-LG-source.zip">Full source</a> · <a href="LICENSE">MIT License</a></p>
 
 SpectraDown (formerly Prism Mobile) brings the Prism download engine and a dark, glass-inspired interface to Android. The source is based on [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager), revision [106dc8f](https://github.com/FortoGraphy/prism-download-manager/tree/106dc8f027d18613f52f035e5fb86046e57429c0) (Prism 1.4.6). It is unofficial and independent of the original project.
+
+## Version 1.0.0 Beta 6 — Liquid Glass Edition
+
+- Integrated DeepSeek-assisted Liquid Glass styling, animated splash, touch feedback and navigation transitions.
+- Retained beta.5 deletion-confirmation protection, original native download engines and own-repository updater.
+- Same SpectraDown name, package ID and signing certificate; update in place from previous versions.
+- Maintainer reported the installed APK working. Signature and 16 KiB alignment verified; 36 JVM rule tests passed. Full device acceptance remains limited. See [Beta 6 test report](SpectraDown-1.0.0-beta.6-LG-TEST-REPORT.txt).
+- Older releases remain available on the [release history](https://github.com/TechLearner007/Prism-Mobile/releases).
 
 ## Version 1.0.0 Beta 4 — experimental
 
@@ -48,7 +56,7 @@ Beta 3 UI previews from the phone-sized local test environment (mocked Android b
 ## Installation
 
 1. Download the signed ARM64 APK above. Android may ask for permission to install from your browser/file manager.
-2. Upgrade directly over SpectraDown Beta 3 or Prism Mobile Beta 2 (same signing certificate and package). Back up important files first.
+2. Upgrade directly over SpectraDown Beta 4, Beta 3 or Prism Mobile Beta 2 (same signing certificate and package). Back up important files first.
 3. Open Settings → Downloads → Download location to choose your folder or use public Downloads/SpectraDown. Android may restrict access to certain roots; use an allowed folder.
 4. Long-press a download card for deletion options.
 
@@ -56,7 +64,7 @@ Beta 3 UI previews from the phone-sized local test environment (mocked Android b
 
 **Original developer:** Jan Sechovec and Prism contributors — [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager). Original copyright © 2026 Jan Sechovec and Prism contributors.
 
-**Tharan Brad (TechLearner007) — project developer and maintainer. ChatGPT — AI development assistance.**
+**Tharan Brad (TechLearner007) — project developer and maintainer. ChatGPT — AI development assistance. DeepSeek — Liquid Glass design assistance.**
 
 Tharan led the project, selected the name/logo, and tested the Android build; GPT assisted with porting, fixes, builds and documentation. The original engine remains the work of the original contributors. This is an independent adaptation, not an official Prism release.
 
@@ -64,7 +72,7 @@ SpectraDown is distributed under the [MIT License](LICENSE), with the upstream n
 
 ## Source and builds
 
-Download and extract [the full project source archive](SpectraDown-1.0.0-beta.4-source.zip). It includes the Android shell, native Rust source, React UI, extension, lockfiles, build scripts, and tests.
+Download and extract [the full project source archive](SpectraDown-1.0.0-beta.6-LG-source.zip). It includes the Android shell, native Rust source, React UI, extension, lockfiles, build scripts, and tests.
 
 Build on Linux with Rust (aarch64-linux-android), JDK 21, Node/npm, Android SDK 35/36 and build-tools 35 and NDK r27c:
 1. Run `cd ui && npm ci && npm run build && cd ..`.
