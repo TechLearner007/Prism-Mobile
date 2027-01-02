@@ -1,89 +1,145 @@
 <p align="center">
-  <img src="spectradown-logo.png" width="112" alt="SpectraDown logo">
+  <img src="spectradown-logo.png" alt="SpectraDown logo" width="116">
 </p>
 <h1 align="center">SpectraDown</h1>
-<p align="center">An independent, open-source Android download manager based on Prism.</p>
+<p align="center"><strong>Beyond speed. Designed to flow.</strong></p>
 <p align="center">
-  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.6/SpectraDown-1.0.0-beta.6-LG-arm64.apk"><img src="https://img.shields.io/badge/DOWNLOAD%20APK-1.0.0%20BETA%206-8175EC?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download SpectraDown APK"></a>
+  A powerful, independent open-source Android download manager featuring a Liquid Glass interface.
 </p>
-<p align="center"><strong><a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.6/SpectraDown-1.0.0-beta.6-LG-arm64.apk">Direct APK download</a></strong> · Android 8.0+ · ARM64 · 26.4 MiB<br>
-<a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.6">Release notes and checksums</a> · <a href="SpectraDown-1.0.0-beta.6-LG-source.zip">Full source</a> · <a href="LICENSE">MIT License</a></p>
+<p align="center">
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk"><img alt="Download APK — Beta 8" src="https://img.shields.io/badge/DOWNLOAD%20APK-BETA%208-7861e9?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+</p>
+<p align="center">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-36c99a?logo=android">
+  <img alt="ARM64" src="https://img.shields.io/badge/ABI-ARM64-7078f6">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-777b8e"></a>
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases"><img alt="Release download count" src="https://img.shields.io/github/downloads/TechLearner007/Prism-Mobile/total?label=downloads&amp;color=7861e9"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.8">Release notes</a> ·
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip">Complete source</a> ·
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases">All releases</a> ·
+  <a href="https://github.com/TechLearner007/Prism-Mobile/issues">Report a bug</a>
+</p>
 
-SpectraDown (formerly Prism Mobile) brings the Prism download engine and a dark, glass-inspired interface to Android. The source is based on [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager), revision [106dc8f](https://github.com/FortoGraphy/prism-download-manager/tree/106dc8f027d18613f52f035e5fb86046e57429c0) (Prism 1.4.6). It is unofficial and independent of the original project.
+> **Beta 8 — 1.0.0-beta.8** · 2 January 2027 · 27.30 MiB · ARM64 · Pre-release. The maintainer has successfully tested this version on his Android phone. Upgrade directly from compatible signed versions without uninstalling.
 
-## Version 1.0.0 Beta 6 — Liquid Glass Edition
+## See it in action
 
-- Integrated DeepSeek-assisted Liquid Glass styling, animated splash, touch feedback and navigation transitions.
-- Retained beta.5 deletion-confirmation protection, original native download engines and own-repository updater.
-- Same SpectraDown name, package ID and signing certificate; update in place from previous versions.
-- Maintainer reported the installed APK working. Signature and 16 KiB alignment verified; 36 JVM rule tests passed. Full device acceptance remains limited. See [Beta 6 test report](SpectraDown-1.0.0-beta.6-LG-TEST-REPORT.txt).
-- Older releases remain available on the [release history](https://github.com/TechLearner007/Prism-Mobile/releases).
-
-## Version 1.0.0 Beta 4 — experimental
-
-- Magnet links and .torrent document import through the native libtorrent4j engine alongside the existing HTTP(S)/FTP(S) engine. Peer/seed statistics, pause/resume, and completed-file export.
-- Browser full-screen toggle retains the address/search bar and an exit control.
-- Own-repository HTTPS [update manifest](update.json), replacing REST release queries, with caching/backoff, SHA-256 verification handoff, and manual release-page fallback.
-- Install Beta 4 manually once if Beta 3 reports HTTP 405. Same signing identity and package.
-- Real Android peer transfers still require device acceptance testing; see [Beta 4 test report](SpectraDown-1.0.0-beta.4-TEST-REPORT.txt). This is a prerelease, not a stable torrent client.
-- Older releases remain available: [Beta 3](https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.3) and [Beta 2](https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.2).
-
-## Version 1.0.0 Beta 3
-
-- New SpectraDown name and approved logo across the app and launcher.
-- Public Downloads/SpectraDown destination, plus an Android folder picker with persistent permissions. Files are published on completion; private segmented staging supports pause and resume. On Android 8/9, choose a writable folder first.
-- Long-press a download's progress card to stop/delete its data. Completed entries can be removed from history while keeping the saved file, or deleted from the device.
-- Browser focus and keyboard fixes for typing in search fields; the optional browser remains off by default.
-- App identity, signing certificate, history and settings preserved for upgrades from Prism Mobile Beta 2.
-
-## Features
-
-- Parallel HTTP(S)/FTP(S) downloads, pause/resume, queues, configurable connection counts and speed limits, live speed graphs, file maps, and optional SHA-256 verification.
-- Swipeable bottom navigation, animated transitions, dark and light themes and optional glass effects.
-- Optional built-in browser with ad/tracker filtering, custom blocked domains and site exceptions. Enable it under Settings.
-- Android Share and direct URL capture from external browsers; an unsigned development Firefox extension is included in source. Silent interception of every browser download is not supported.
-- Manual update checks use this independent repository’s HTTPS manifest, not the upstream Prism repository or GitHub REST release API.
-
-## Screenshots
-
-Beta 3 UI previews from the phone-sized local test environment (mocked Android bridge, not device screenshots).
+Four silent, looping demonstrations captured from the actual Beta 8 UI running in a phone-sized browser test harness with representative sample data. They demonstrate the interface, not physical-device recordings or real network transfers. Android permission screens, live WebView thumbnails and sound playback require a real device.
 
 <table>
-<tr><td align="center"><strong>Downloads</strong><br><img src="screenshot-home-beta3.png" width="240" alt="SpectraDown downloads"></td><td align="center"><strong>Optional browser</strong><br><img src="screenshot-browser-beta3.png" width="240" alt="SpectraDown browser"></td></tr>
-<tr><td align="center"><strong>Settings</strong><br><img src="screenshot-settings-beta3.png" width="240" alt="SpectraDown settings"></td><td align="center"><strong>Welcome</strong><br><img src="screenshot-welcome-beta3.png" width="240" alt="SpectraDown welcome"></td></tr>
+  <tr>
+    <td align="center"><strong>Glass launch &amp; download review</strong><br><img src="docs/beta8/demo-launch.gif" width="236" alt="Animated splash, clipboard sheet and link review"><br><a href="docs/beta8/demo-launch.mp4">MP4 version</a></td>
+    <td align="center"><strong>AMOLED &amp; personalization</strong><br><img src="docs/beta8/demo-appearance.gif" width="236" alt="Switching AMOLED, fonts and toggle styles"><br><a href="docs/beta8/demo-appearance.mp4">MP4 version</a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Browser tabs &amp; media</strong><br><img src="docs/beta8/demo-browser.gif" width="236" alt="Tab list, private tabs, media review and download glow"><br><a href="docs/beta8/demo-browser.mp4">MP4 version</a></td>
+    <td align="center"><strong>Permission &amp; notification center</strong><br><img src="docs/beta8/demo-permissions.gif" width="236" alt="Permissions and notification sound selection"><br><a href="docs/beta8/demo-permissions.mp4">MP4 version</a></td>
+  </tr>
 </table>
 
-## Installation
+## What's new in Beta 8
 
-1. Download the signed ARM64 APK above. Android may ask for permission to install from your browser/file manager.
-2. Upgrade directly over SpectraDown Beta 4, Beta 3 or Prism Mobile Beta 2 (same signing certificate and package). Back up important files first.
-3. Open Settings → Downloads → Download location to choose your folder or use public Downloads/SpectraDown. Android may restrict access to certain roots; use an allowed folder.
-4. Long-press a download card for deletion options.
+| Area | Improvements |
+| :--- | :--- |
+| **Liquid Glass** | Redesigned splash, branded icon, modern confirmation sheets, animated navigation and a brief download-icon glow once a captured transfer begins. |
+| **Personalization** | AMOLED, dark/light/system themes, Inter, Manrope, Outfit, Android sans, serif and JetBrains Mono; three switches, optional wobble, density/text size and immersive app fullscreen. |
+| **Browser** | Up to eight tabs, in-memory page previews, optional normal-tab restoration, bookmarks/history and isolated private profiles on supported Android System WebView. |
+| **Media links** | Review direct video/audio URLs, find accessible page media, review recognized platform page links or open them in a compatible external media app. |
+| **Permission center** | Check notifications and scoped folder access; no unnecessary phone, microphone or broad audio permission. |
+| **Notifications** | Four CC0 interface tones, preview controls, separate completion/failure choices and Android channel sound settings. |
+| **Download control** | Settings Plus, speed presets, parallel transfer limits, category folders, torrent defaults, Wi-Fi/charging/battery-saver rules, storage statistics, preference backup and restore. |
 
-## Developer credits and license
+## Screenshot gallery
 
-**Original developer:** Jan Sechovec and Prism contributors — [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager). Original copyright © 2026 Jan Sechovec and Prism contributors.
+<table>
+  <tr>
+    <td align="center"><strong>Glass splash</strong><br><img src="docs/beta8/splash.png" width="210" alt="SpectraDown glass splash"></td>
+    <td align="center"><strong>Clipboard review</strong><br><img src="docs/beta8/clipboard.png" width="210" alt="Glass clipboard dialog"></td>
+    <td align="center"><strong>Download review</strong><br><img src="docs/beta8/download-review.png" width="210" alt="Reviewing a download before starting"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Browser</strong><br><img src="docs/beta8/browser.png" width="210" alt="Browser start screen"></td>
+    <td align="center"><strong>Tabs</strong><br><img src="docs/beta8/tabs.png" width="210" alt="Normal and private tab controls, sample tab placeholders"></td>
+    <td align="center"><strong>Media links</strong><br><img src="docs/beta8/media.png" width="210" alt="Media link review"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>AMOLED</strong><br><img src="docs/beta8/amoled.png" width="210" alt="Pure black appearance settings"></td>
+    <td align="center"><strong>Permissions</strong><br><img src="docs/beta8/permissions.png" width="210" alt="Permission management"></td>
+    <td align="center"><strong>Sounds</strong><br><img src="docs/beta8/sounds.png" width="210" alt="Notification tone settings"></td>
+  </tr>
+</table>
 
-**Tharan Brad (TechLearner007) — project developer and maintainer. ChatGPT — AI development assistance. DeepSeek — Liquid Glass design assistance.**
+[Browse all gallery files](docs/beta8)
 
-Tharan led the project, selected the name/logo, and tested the Android build; GPT assisted with porting, fixes, builds and documentation. The original engine remains the work of the original contributors. This is an independent adaptation, not an official Prism release.
+## What you can do
 
-SpectraDown is distributed under the [MIT License](LICENSE), with the upstream notice preserved and third-party components under their own licenses. See [licensing, provenance and credits](LICENSE-DETAILS.md), [upstream third-party inventory](THIRD_PARTY-UPSTREAM.md), and [supplemental dependency licenses](SpectraDown-1.0.0-beta.4-LICENSES.zip). The complete source archive includes the original and supplemental notices. The signing key is private.
+- **Download files:** Parallel HTTP/HTTPS/FTP(S), pause/resume, queues, connection and transfer-speed controls, live speed graphs and optional SHA-256 verification.
+- **Manage files and torrents:** Select download folders with Android's scoped storage picker, keep completed files or delete them from history, import magnet links or .torrent files, inspect peers and torrent progress. BitTorrent remains experimental; peers may see your IP.
+- **Browse without leaving the app:** Enable the optional browser, navigate/search, manage bookmarks/history/tabs, use per-site exceptions for its host and cosmetic ad-filter rules.
+- **Capture from other apps:** Use Android's Share menu or paste a direct link. External browser automatic interception is not universal. An unsigned Firefox development extension is included in the source.
+- **Review before downloading:** The download sheet shows the destination and options; platform webpage links are not silently saved as video files.
 
-## Source and builds
+## Getting started
 
-Download and extract [the full project source archive](SpectraDown-1.0.0-beta.6-LG-source.zip). It includes the Android shell, native Rust source, React UI, extension, lockfiles, build scripts, and tests.
+1. **[Download the signed Beta 8 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk)** on an ARM64 Android 8.0 or newer device.
+2. Open the APK and allow installation from your chosen file manager if Android requires it. For an existing SpectraDown install with the same signing certificate, update in place; back up important files first.
+3. Open Settings and use **Permission center** to review notifications and choose a writable download location. On Android 8/9, pick a writable folder before saving.
+4. Paste a direct file URL, or use Share → SpectraDown from a compatible external app. Review the link, destination and options, then start the transfer.
+5. Use **Settings → Appearance** for AMOLED, fonts, switch designs and motion; **Settings → Notifications** for sounds. Enable the optional browser in settings if desired. Long-press a download card for deletion options.
+6. Use the in-app update check for releases from this repository only.
 
-Build on Linux with Rust (aarch64-linux-android), JDK 21, Node/npm, Android SDK 35/36 and build-tools 35 and NDK r27c:
-1. Run `cd ui && npm ci && npm run build && cd ..`.
-2. Run `./build-native.sh`.
-3. Run `./fetch-torrent-deps.sh` to obtain pinned torrent dependencies.
-4. Set your own private `PRISM_KEYSTORE` and `PRISM_KEYSTORE_PASSWORD`, and run `./build-apk.sh`.
+### Compatibility & boundaries
 
-See the included README for tool configuration. To update the published app, the original private signing key is required. Beta 4 includes libtorrent4j and its notices, with supplemental licenses also distributed separately.
+- Package: `dev.prism.mobile` · Version code: `10008` · Minimum API: 26 · Target API: 35 · ABI: `arm64-v8a`.
+- Private tab isolation requires Android System WebView's multi-profile support; unavailable devices do not silently fall back to a non-private profile. Private mode does not conceal your IP, and explicitly downloaded files remain in the ordinary download list.
+- Media support is direct accessible URLs and handoff, not a built-in universal YouTube/X/Instagram extractor. No DRM bypass, protected-stream extraction or HLS/DASH remux.
+- Google login uses Google's own page, which may reject embedded WebViews. External-browser logins do not sync into SpectraDown. No account is required for downloads.
+- Not every site, device, folder provider or notification setting is supported. Android controls system permission dialogs, custom notification channels and sound playback. Browser filtering does not guarantee all ads are blocked.
+- Use the app to download files and media you have permission to access. Upstream desktop features are not all implemented.
 
-## Testing and limits
+## Release assets & integrity
 
-Beta 4 passed APK build/signature/16 KiB alignment, 36 JVM rules and 12 mocked phone UI scenarios. Native torrent metadata creation and parsing passed, but a real peer transfer was not verified because the test host could not obtain listening ports. See the [Beta 4 test report](SpectraDown-1.0.0-beta.4-TEST-REPORT.txt). Tharan reported the Beta 3 app working on his phone. APK signatures and alignment, 23 JVM rules and ten mocked UI scenarios passed. The [test report](TEST-REPORT.txt) records the pre-publication testing scope and device checklist. Not every phone, folder provider or web page is verified. The app's filter cannot block all ads, and browser cookies are not handed to the download engine. No complete desktop feature parity is claimed. No in-app telemetry or account is required.
+| File | Purpose |
+| :--- | :--- |
+| [Signed ARM64 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk) | Install/update |
+| [Full source ZIP](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip) | Android, Rust, React UI, build scripts, extension, tests and licenses |
+| [Test report](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-TEST-REPORT.txt) | Build verification and limitations, recorded during the private test phase |
+| [SHA-256 checksums](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-SHA256SUMS.txt) | Verify downloads |
 
-[Changelog](CHANGELOG.md) · [Report issues](https://github.com/TechLearner007/Prism-Mobile/issues)
+APK SHA-256:
+
+```
+ada0837e853c576ea7a96a01c8b80f0ba7cd7a6e972ec59f5c9ea654b76f6718
+```
+
+The published APK and original source archive are identical to the files tested and approved by the maintainer. APK v2/v3 signatures and 16 KiB alignment passed; both native download-engine libraries match Beta 7. Preference tests, 27 JVM rule checks and phone-sized mocked UI regression checks passed. The test report documents the pre-release verification scope; it predates public release. The [update manifest](update.json) points to this release and checksum.
+
+## Build from source
+
+Download and extract the **[full Beta 8 source archive](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip)**. Use Linux, Rust with the aarch64-linux-android target, JDK 17+, Node/npm, Android SDK 35/36, Android build-tools 35 and the NDK. Follow the source's README to configure tool paths.
+
+```sh
+cd ui && npm ci && npm run build && cd ..
+./build-native.sh
+./build-apk.sh
+```
+
+The APK script fetches and verifies pinned libtorrent4j and AndroidX dependencies. Set your own private keystore and signing password through the documented environment variables. The original signing key is **not** distributed, so independently signed builds cannot update the published app in place.
+
+## Developer credits
+
+**Original developer:** Jan Sechovec and Prism contributors — [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager), original MIT-licensed source, based on [Prism 1.4.6 revision 106dc8f](https://github.com/FortoGraphy/prism-download-manager/tree/106dc8f027d18613f52f035e5fb86046e57429c0).
+
+**Tharan Brad (TechLearner007)** — project developer and maintainer  
+**ChatGPT** — AI development assistance  
+**DeepSeek** — Liquid Glass design assistance  
+
+SpectraDown (formerly Prism Mobile) is an independent, unofficial Android adaptation, not an official upstream release. The original native download engine remains credited to its original contributors.
+
+[MIT License](LICENSE) · [Licensing, provenance, fonts and sound notices](LICENSE-DETAILS.md) · [Third-party inventory](THIRD_PARTY-UPSTREAM.md) · [Changelog](CHANGELOG.md).
+
+---
+
+Have feedback? Open an [issue](https://github.com/TechLearner007/Prism-Mobile/issues) with Android version, WebView version, app version and steps to reproduce. Please do not share credentials, personal download links or private data.

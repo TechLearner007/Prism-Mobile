@@ -1,0 +1,72 @@
+SPECTRADOWN 1.0.0-beta.8 — private release verification
+Date: 2 January 2027
+Base: verified SpectraDown beta.7 source and APK.
+Package: dev.prism.mobile; versionCode 10008; arm64-v8a; minSdk 26; targetSdk 35.
+No publishing to GitHub or F-Droid. Signing credentials remain private.
+
+BUILD / ARTIFACT VERIFICATION
+PASS Vite production build, Java 8 compile against Android SDK 36, D8 dex, aapt2,
+     APK ZIP integrity, APK signature schemes v2/v3 and 16 KB zip alignment.
+PASS Original certificate SHA-256:
+fac1f1cb8c7ef4aa1680120d273171b4c7b83adc52d0cb397b0d2f11246657aa
+PASS Identical native libraries when compared with Beta 7:
+libprism_mobile.so 18510405edbec4628da26ce38a49b95b30c48ac4e55a427dd80039b5fd4b7205
+libtorrent4j.so 6428158f8e012f048f85eb790317e55cf8557ba4018d53e543e86dd9c25cef2f
+PASS Pinned libtorrent4j and AndroidX WebKit/Core/Annotation dependency hashes.
+PASS No new broad storage, phone, contacts, microphone, or audio permission.
+
+AUTOMATED HOST VERIFICATION
+PASS Preferences unit tests (6).
+PASS Browser rules (5), policy rules (9), update-manifest rules (13).
+PASS Beta 7 shell regression checks: settings search, device policy settings,
+     torrent/notification handoff, browser configuration, import/export, persistence,
+     narrow screen, statistics, no JS errors.
+PASS Beta 8 phone-sized Chromium shell tests, with a mocked Android bridge:
+PASS post-splash clipboard sheet (no JavaScript confirm)
+PASS AMOLED, font, switch design, wobble and fullscreen bridge
+PASS permission center, notification sound preferences and previews
+PASS browser tabs/private handoff, media review, glow after successful add
+PASS external platform page routed instead of falsely saving as a media file
+PASS glow clears, narrow viewport, no JS exceptions
+
+FEATURE BEHAVIOR AND LIMITATIONS
+- App-owned JavaScript confirms and native AlertDialogs replaced with styled
+  sheets. Android permission screens, pickers and system settings remain managed
+  by Android. Remote website JS prompts are cancelled; alerts/confirmations
+  have an origin-labelled sheet. Device rendering is unverified.
+- Clipboard offer appears after the app's splash animation when opted in.
+- AMOLED shell, six typefaces (Inter, Manrope, Outfit, Android sans, serif,
+  JetBrains Mono), switch styles and wobble; full-screen maps to Android bars.
+- Downloads glow once a browser-origin added job enters probing/downloading/
+  finalizing or completes very quickly, not merely when an inactive job is queued.
+- Browser cap eight tabs. Normal tab URL restoration is a preference (on by
+  default for fresh installs, existing preferences retained). Thumbnails are
+  actual WebView draws held in memory; blank/unrendered pages may have a
+  placeholder. Bookmarks and history are local. Private tab profile is isolated
+  using AndroidX WebKit MULTI_PROFILE, only if supported by device WebView.
+  Private tabs don't save history, thumbnails or restore state. Private
+  profiles are deleted on close/normal teardown and stale profiles on startup.
+  If a private tab explicitly downloads a file, the download remains in the
+  normal download list. Private mode does not hide IP addresses.
+- Direct HTML video/audio source URLs and relevant og media tags may be
+  discovered. Platform page URLs from Android Share are recognized and offered
+  for browser review or external compatible apps. No built-in yt-dlp, HLS/DASH
+  remux, DRM bypass, platform extraction, or promise every site downloads.
+  The browser can open Google's own sign-in page, but Google may decline
+  WebView sign-in; external browser sign-in does not sync sessions into the app.
+- Four CC0 Kenney samples with previews; selected event channel created on
+  demand. Android notification channels and sound picker retain ultimate
+  authority; playback, channel customization and permission states need phone
+  testing. The app intentionally does not request phone or broad audio access.
+- Source archive includes APK build script, native source, licenses, tests,
+  detailed README and preview screenshot assets (mocked bridge).
+- No Android physical device/emulator runtime tests in this session. Tests do
+  not guarantee installation, transfer behavior, private-profile cleanup,
+  thumbnail drawing, Google sign-in, audio playback, storage or OS UI runtime.
+  Install over beta.7 without uninstalling, verify in-place update on the phone;
+  keep previous release and app data backup. Report any crashes or errors.
+
+Unimplemented compared with the requested universal platform support:
+Fully integrated extraction from YouTube, X, Instagram and other social media
+pages. Direct accessible media and handoff only. No GitHub page was published;
+the source includes the updated README and preview gallery.

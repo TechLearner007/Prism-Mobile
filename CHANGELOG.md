@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.0-beta.8 — Liquid Glass & Browser
+
+- Integrated Beta 7's Settings Plus: searchable groups, transfer policies, storage statistics, backup and restore, browser settings.
+- Modern glass confirmation sheets, logo splash, clipboard review after splash, browser-origin download glow.
+- AMOLED appearance, six typefaces, three switch designs, spring wobble toggle and immersive full-app mode.
+- Up to eight tabs, history, bookmarks, optional normal-tab restoration and isolated private browser profiles on supported WebView.
+- Media link review, accessible direct-page media discovery and external platform handoff.
+- Permission center, four CC0 interface sounds and Android notification channel settings.
+- Maintainer tested the Android app successfully; artifact, rule and mocked shell tests passed. Full platform extraction and protected-stream downloading are not included.
+- Unchanged package, signing identity and native engines; earlier releases remain available.
+
 ## 1.0.0-beta.6 — Liquid Glass Edition
 
 - Liquid Glass theme, animated splash, press feedback and navigation transitions from DeepSeek-assisted source.

@@ -38,3 +38,8 @@ This project is provided as-is. If an attribution or license notice is missing o
 ## Beta 4 BitTorrent engine
 
 The independent Android port includes the unmodified `org.libtorrent4j:libtorrent4j:2.1.0-39` Java wrapper and `org.libtorrent4j:libtorrent4j-android-arm64:2.1.0-39` native distribution. The pinned artifact SHA-256 checks and retrieval locations are in fetch-torrent-deps.sh. The upstream libtorrent4j/FrostWire MIT notices, underlying libtorrent BSD 3-Clause notice, Boost Software License and OpenSSL 3.5.5 Apache-2.0 license are bundled in android/assets/torrent-licenses/. This is independent from the original Rust engine.
+
+
+## Beta 8 additions
+
+AndroidX WebKit 1.9.0, Core 1.1.0 and Annotation 1.2.0 are pinned in the source build script and licensed Apache-2.0. Manrope and Outfit fonts are supplied under SIL Open Font License 1.1. Four Kenney CC0 interface sounds include provenance and license notices in the source and APK. DeepSeek assisted the Liquid Glass design. No universal media extractor or copyrighted music tracks are bundled.
