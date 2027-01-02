@@ -14,11 +14,11 @@ RepoType: git
 Repo: https://github.com/TechLearner007/Prism-Mobile.git
 
 Builds:
-  - versionName: 1.0.0-beta.4
-    versionCode: 10004
-    disable: Candidate only; real Android torrent transfer and reproducible upstream
-      signing not yet verified.
-    commit: 6b1f597d1dba2a298bba9719a8c1d052bb17cad5
+  - versionName: 1.0.0-beta.5
+    versionCode: 10005
+    disable: Unpublished candidate; Beta 5 device acceptance, official buildserver
+      reproduction and dependency review pending.
+    commit: f61068e444d4b656580b29e7f98984c0cf6480a6
     subdir: source
     sudo:
       - apt-get update
@@ -56,8 +56,9 @@ MaintainerNotes: |
   The scanignore item is a text-only archive of third-party license notices.
   The two libtorrent4j Maven Central artifacts are pinned by SHA-256 and
   must be accepted after dependency review. npm uses its checked-in lockfile.
-  Before enabling a release, verify the actual Android torrent transfer,
-  the official build and upstream-signed reproducibility. See source/fdroid/README.md.
+  Beta 4 torrent and deletion success reported by the maintainer on Android.
+  Before enabling Beta 5, test it on Android, publish a distinct tag and signed
+  APK without altering old releases, and verify official build reproducibility. See source/fdroid/README.md.
 
 AutoUpdateMode: None
 UpdateCheckMode: None

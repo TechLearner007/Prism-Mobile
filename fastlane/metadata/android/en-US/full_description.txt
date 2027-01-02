@@ -4,7 +4,7 @@ SpectraDown is an independent Android port of Prism Download Manager. Download f
 • Optional built-in browser with host-based ad and tracker filtering.
 • Send direct URLs from other Android apps through the Share menu.
 • Optional browser full-screen mode retains the search/address bar.
-• Experimental BitTorrent magnet and .torrent document import, peer counts and pause/resume. Real Android peer transfers still require acceptance testing.
+• Experimental BitTorrent magnet and .torrent document import, peer counts and pause/resume. Torrent downloads and deletion were reported working on Beta 4 by the maintainer; the new candidate is awaiting device acceptance.
 • No account required, no in-app advertising or telemetry.
 
 Android 8.0+ on ARM64 devices. Android 8/9 users should select a writable destination folder first. Only download or share material you are authorized to distribute.

@@ -13,7 +13,7 @@ SpectraDown (formerly Prism Mobile) brings the Prism download engine and a dark,
 
 ## F-Droid preparation
 
-The separate preparation branch includes an extracted source tree and an unsigned build recipe. See [F-Droid readiness and verification](fdroid/README.md). Not yet submitted or accepted.
+The separate preparation branch includes the extracted source tree, a deterministic unsigned build recipe and the unpublished Beta 5 deletion-confirmation candidate. Beta 4 remains the current published release. See [F-Droid readiness and verification](fdroid/README.md). Not yet submitted or accepted.
 
 ## Version 1.0.0 Beta 4 — experimental
 
@@ -21,7 +21,7 @@ The separate preparation branch includes an extracted source tree and an unsigne
 - Browser full-screen toggle retains the address/search bar and an exit control.
 - Own-repository HTTPS [update manifest](update.json), replacing REST release queries, with caching/backoff, SHA-256 verification handoff, and manual release-page fallback.
 - Install Beta 4 manually once if Beta 3 reports HTTP 405. Same signing identity and package.
-- Real Android peer transfers still require device acceptance testing; see [Beta 4 test report](SpectraDown-1.0.0-beta.4-TEST-REPORT.txt). This is a prerelease, not a stable torrent client.
+- The maintainer reports that Beta 4 torrent downloads and deletion work on a real Android device; detailed coverage and Beta 5 device testing remain pending. See [Beta 4 test report](SpectraDown-1.0.0-beta.4-TEST-REPORT.txt). This is a prerelease, not a stable torrent client.
 - Older releases remain available: [Beta 3](https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.3) and [Beta 2](https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.2).
 
 ## Version 1.0.0 Beta 3
