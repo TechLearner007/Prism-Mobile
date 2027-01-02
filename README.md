@@ -7,7 +7,7 @@
   A powerful, independent open-source Android download manager featuring a Liquid Glass interface.
 </p>
 <p align="center">
-  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk"><img alt="Download APK — Beta 8" src="https://img.shields.io/badge/DOWNLOAD%20APK-BETA%208-7861e9?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-arm64.apk"><img alt="Download APK — Beta 9" src="https://img.shields.io/badge/DOWNLOAD%20APK-BETA%209-7861e9?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
 </p>
 <p align="center">
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-36c99a?logo=android">
@@ -16,15 +16,15 @@
   <a href="https://github.com/TechLearner007/Prism-Mobile/releases"><img alt="Release download count" src="https://img.shields.io/github/downloads/TechLearner007/Prism-Mobile/total?label=downloads&amp;color=7861e9"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.8">Release notes</a> ·
-  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip">Complete source</a> ·
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.9">Release notes</a> ·
+  <a href="https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-source.zip">Complete source</a> ·
   <a href="https://github.com/TechLearner007/Prism-Mobile/releases">All releases</a> ·
   <a href="https://github.com/TechLearner007/Prism-Mobile/issues">Report a bug</a>
 </p>
 
-> **Beta 8 — 1.0.0-beta.8** · 2 January 2027 · 27.30 MiB · ARM64 · Pre-release. The maintainer has successfully tested this version on his Android phone. Upgrade directly from compatible signed versions without uninstalling.
+> **Beta 9 — 1.0.0-beta.9** · 2 January 2027 · 27.30 MiB · ARM64 · Pre-release. The maintainer has successfully tested this version on his Android phone. Upgrade directly from compatible signed versions without uninstalling.
 
-## Beta 9 — External browser integration (release pending)
+## What's new in Beta 9 — External browser integration
 
 The tested Beta 9 build implements the Firefox and Vivaldi feature request from [@peerkaiser8-create](https://github.com/peerkaiser8-create) in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1).
 
@@ -34,7 +34,7 @@ The tested Beta 9 build implements the Firefox and Vivaldi feature request from 
 - **Vivaldi:** Settings → Downloads → External download manager → SpectraDown.
 - Android Share remains available as a fallback. Browser authentication cookies are not transferred.
 
-The maintainer reports successful phone testing. The signed Beta 9 APK and full source are ready but not yet published. The release download links and update manifest below still point to Beta 8 until the new assets are available.
+The maintainer reports successful phone testing. The signed Beta 9 APK and full source are now published. The download links and in-app update manifest point to Beta 9. External-handler availability depends on browser versions and file types.
 
 ## See it in action
 
@@ -51,7 +51,7 @@ Four silent, looping demonstrations captured from the actual Beta 8 UI running i
   </tr>
 </table>
 
-## What's new in Beta 8
+## Features retained from Beta 8
 
 | Area | Improvements |
 | :--- | :--- |
@@ -95,7 +95,7 @@ Four silent, looping demonstrations captured from the actual Beta 8 UI running i
 
 ## Getting started
 
-1. **[Download the signed Beta 8 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk)** on an ARM64 Android 8.0 or newer device.
+1. **[Download the signed Beta 9 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-arm64.apk)** on an ARM64 Android 8.0 or newer device.
 2. Open the APK and allow installation from your chosen file manager if Android requires it. For an existing SpectraDown install with the same signing certificate, update in place; back up important files first.
 3. Open Settings and use **Permission center** to review notifications and choose a writable download location. On Android 8/9, pick a writable folder before saving.
 4. Paste a direct file URL, or use Share → SpectraDown from a compatible external app. Review the link, destination and options, then start the transfer.
@@ -104,7 +104,7 @@ Four silent, looping demonstrations captured from the actual Beta 8 UI running i
 
 ### Compatibility & boundaries
 
-- Package: `dev.prism.mobile` · Version code: `10008` · Minimum API: 26 · Target API: 35 · ABI: `arm64-v8a`.
+- Package: `dev.prism.mobile` · Version code: `10009` · Minimum API: 26 · Target API: 35 · ABI: `arm64-v8a`.
 - Private tab isolation requires Android System WebView's multi-profile support; unavailable devices do not silently fall back to a non-private profile. Private mode does not conceal your IP, and explicitly downloaded files remain in the ordinary download list.
 - Media support is direct accessible URLs and handoff, not a built-in universal YouTube/X/Instagram extractor. No DRM bypass, protected-stream extraction or HLS/DASH remux.
 - Google login uses Google's own page, which may reject embedded WebViews. External-browser logins do not sync into SpectraDown. No account is required for downloads.
@@ -115,22 +115,22 @@ Four silent, looping demonstrations captured from the actual Beta 8 UI running i
 
 | File | Purpose |
 | :--- | :--- |
-| [Signed ARM64 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk) | Install/update |
-| [Full source ZIP](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip) | Android, Rust, React UI, build scripts, extension, tests and licenses |
-| [Test report](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-TEST-REPORT.txt) | Build verification and limitations, recorded during the private test phase |
-| [SHA-256 checksums](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-SHA256SUMS.txt) | Verify downloads |
+| [Signed ARM64 APK](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-arm64.apk) | Install/update |
+| [Full source ZIP](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-source.zip) | Android, Rust, React UI, build scripts, extension, tests and licenses |
+| [Test report](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-TEST-REPORT.txt) | Build verification and limitations, recorded during the private test phase |
+| [SHA-256 checksums](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-SHA256SUMS.txt) | Verify downloads |
 
 APK SHA-256:
 
 ```
-ada0837e853c576ea7a96a01c8b80f0ba7cd7a6e972ec59f5c9ea654b76f6718
+15e9ce8e32f725cb667e89fac54ccb14041a249d6f8d53e4dce08c92fb285840
 ```
 
-The published APK and original source archive are identical to the files tested and approved by the maintainer. APK v2/v3 signatures and 16 KiB alignment passed; both native download-engine libraries match Beta 7. Preference tests, 27 JVM rule checks and phone-sized mocked UI regression checks passed. The test report documents the pre-release verification scope; it predates public release. The [update manifest](update.json) points to this release and checksum.
+The published APK, complete source archive and test report match the saved SHA-256 checksums. The recorded pre-release checks passed APK v2/v3 signatures, 16 KiB alignment, matching native download-engine libraries from Beta 8, 20 external-handoff input validation cases, existing preference and JVM rule tests, and mocked UI regression checks. The test report predates the maintainer's successful phone test; external browser compatibility across devices is not guaranteed. The [update manifest](update.json) points to this release and checksum.
 
 ## Build from source
 
-Download and extract the **[full Beta 8 source archive](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-source.zip)**. Use Linux, Rust with the aarch64-linux-android target, JDK 17+, Node/npm, Android SDK 35/36, Android build-tools 35 and the NDK. Follow the source's README to configure tool paths.
+Download and extract the **[full Beta 9 source archive](https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-source.zip)**. Use Linux, Rust with the aarch64-linux-android target, JDK 17+, Node/npm, Android SDK 35/36, Android build-tools 35 and the NDK. Follow the source's README to configure tool paths.
 
 ```sh
 cd ui && npm ci && npm run build && cd ..
@@ -146,7 +146,7 @@ Thank you to everyone who helps improve SpectraDown through feature requests, te
 
 | Contributor | Contribution |
 | :--- | :--- |
-| [@peerkaiser8-create](https://github.com/peerkaiser8-create) | Proposed external download-manager integration for Firefox and Vivaldi in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1), implemented in the tested Beta 9 build. |
+| [@peerkaiser8-create](https://github.com/peerkaiser8-create) | Proposed external download-manager integration for Firefox and Vivaldi in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1), implemented in the published Beta 9 release. |
 
 ## Developer credits
 

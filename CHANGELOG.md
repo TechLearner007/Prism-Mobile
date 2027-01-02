@@ -1,13 +1,13 @@
 # Changelog
 
-## 1.0.0-beta.9 — External browser integration (publication pending)
+## 1.0.0-beta.9 — External browser integration
 
 - Implements the Firefox and Vivaldi external download-manager feature requested by [@peerkaiser8-create](https://github.com/peerkaiser8-create) in [issue #1](https://github.com/TechLearner007/Prism-Mobile/issues/1).
 - Compatible Android browsers can hand off typed HTTP(S) download links and an optional filename to the existing confirmation screen.
 - Review the URL, filename, destination, connections and optional checksum before starting; no download begins automatically.
 - Android Share, manual URL entry, built-in browser capture and torrent entry points remain available.
 - Browser login cookies, request headers, POST requests and blob URLs are not transferred. External handler support varies by browser and file type.
-- Same app package and signing identity; version code 10009. Maintainer reports the app works on his device. Signed build and source are ready; release asset upload remains pending.
+- Same app package and signing identity; version code 10009. Maintainer reports the app works on his device. Signed build, full source and verification files are [published](https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.9) as a pre-release; previous releases remain available.
 - SPECTRA PULSE is not included in this focused integration update.
 
 ## 1.0.0-beta.8 — Liquid Glass & Browser

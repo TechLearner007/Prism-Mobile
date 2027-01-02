@@ -3,8 +3,8 @@
   "repo": "TechLearner007/Prism-Mobile",
   "package": "dev.prism.mobile",
   "abi": "arm64-v8a",
-  "tag": "v1.0.0-beta.8",
-  "page": "https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.8",
-  "apk": "https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.8/SpectraDown-1.0.0-beta.8-arm64.apk",
-  "sha256": "ada0837e853c576ea7a96a01c8b80f0ba7cd7a6e972ec59f5c9ea654b76f6718"
+  "tag": "v1.0.0-beta.9",
+  "page": "https://github.com/TechLearner007/Prism-Mobile/releases/tag/v1.0.0-beta.9",
+  "apk": "https://github.com/TechLearner007/Prism-Mobile/releases/download/v1.0.0-beta.9/SpectraDown-1.0.0-beta.9-arm64.apk",
+  "sha256": "15e9ce8e32f725cb667e89fac54ccb14041a249d6f8d53e4dce08c92fb285840"
 }
